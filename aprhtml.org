@@ -1,0 +1,42 @@
+* Lpr0learnhtml *
+
+Bienvenue sur lpr0learnhtml, ici je vais vous expliquer, comment crée une page web en html. Le principe est simple, je vais vous montrer le fonctionnement des balises html. Par exemple: =<h1></h1>= entre ses 2 balises, vous devrez entrer du texte, pour déterminé le titre du site. Par exemple: 
+=<h1>Mon 1e site</h1>= .
+
+La balise =h1= peut aller jusque =h9= maximum. Plus le chiffre est petit, plus le texte est petit.
+
+* Parlons paragraphe *
+
+Maintenant vous savez comment entrer le titre de votre site web, parlons de la balise qui va vous permettre de mettre du texte sur votre site web!
+La balise: *<p></p>* va vous permettre d'entrer du texte sur votre page web, ou vous le souhaitez.
+
+* J'ai oublier de vous parler des suites *
+
+Une balise comme =<h1>= et =<p>= peut être accompagner d'un stylish (en faite c'est ce qui va vous permettre de modifier la couleur de votres texte), Par exemple: 
+
+<h1 style="color:blue">Bienvenue sur mon site web</h1>
+
+ou bien
+ =<p style=="color:red">Petit paragraph pour vous présenter mon site !</p>
+
+* Si vous voulez apprendre en pratiquent *
+
+Vous avez plusieurs éditeurs de code en ligne, si vous n'avez pas la possibilité d'en télécharger un, mais vous avez: [[https://code.visualstudio.com/download][Visual studio code]]
+A telecharger sur Windows, ou selon l'ordinateur sur lequel vous êtes.
+
+Ensuite vous avez un éditeur en ligne:
+
+[[https://www.arshman.fr/editeur-code-en-ligne/][Editeur html CSS et javascript en ligne]]
+
+Avec ceci, vous pouvez pratiquez facilement ^^.
+
+* Avant d'entrer votre titre et votre paragraph *
+
+Avant d'entrer le titre de votre site et votre paragraph, vous devez entrer les 2 balises =<html>= comme ceci: 
+
+=<html><h1>Bienvenue sur mon site</h1><p>Je vous présente mon site web crée en html</p></html>=
+
+* N'oubliez pas l'éspace *
+
+N'oubliez pas que entre les balises =<html></html>= =<h1></h1>= et =<p></p>= Vous devez sauter une ligne et que vos balises textes doivent toujours êtres entre les 2 balises html.
+
